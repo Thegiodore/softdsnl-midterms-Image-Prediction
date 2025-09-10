@@ -197,7 +197,7 @@ You must submit the following via your LMS or upload system:
 1. ✅ A **PDF report** named `SOFTDSNL_Midterms_Surnames.pdf` that includes:
    - Screenshots of model training results (accuracy/loss).
    - Screenshots of Postman prediction results (10 screenshots, 1 for each category)
-   - **Link to your GitHub repository fork**
+   - **https://github.com/Thegiodore/softdsnl-midterms-Image-Prediction.git**
 
 ---
 
